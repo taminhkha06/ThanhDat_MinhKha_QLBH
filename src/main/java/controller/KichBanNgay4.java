@@ -26,8 +26,8 @@ public class KichBanNgay4 {
     
     // Các message cho kịch bản
     private final String[] GIAI_DOAN_1_MESSAGES = {
-        "cậu nhân viên à có thể bán cho tôi một thứ ko",
-        "tôi sợ lắm"
+        "Cậu nhân viên à có thể bán cho tôi một thứ ko",
+        "Tôi sợ lắm"
     };
 
     private final String[] GIAI_DOAN_2_MESSAGES = {
